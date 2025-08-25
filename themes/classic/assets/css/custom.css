@@ -1,0 +1,76 @@
+/*
+ * Custom code goes here.
+ * A template should always ship with an empty custom.css
+ */
+
+.subcategory-swiper {
+    padding: 20px 10px;
+}
+
+.subcategory-swiper .swiper-wrapper {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+  
+.subcategory-swiper .swiper-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.swiper-slide.subcategory-item {
+    width: 100px !important;
+    flex-shrink: 0;
+    text-align: center;
+    scroll-snap-align: start;
+}
+  
+.subcategory-image a {
+    display: block;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #ddd;
+    transition: all 0.3s ease;
+}
+  
+.subcategory-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.subcategory-image a:hover {
+    transform: scale(1.025);
+}
+
+.subcategory-heading {
+    margin-top: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    text-transform: uppercase;
+    white-space: normal;
+    line-height: 1.2;
+}
+  
+.subcategory-heading span {
+    display: block;
+    font-weight: normal;
+    font-size: 11px;
+    color: #777;
+}
+
+.swiper-button-next, .swiper-button-prev {
+    color: #333;
+    width: 25px;
+    height: 25px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+  
+.swiper-button-next::after, .swiper-button-prev::after {
+    font-size: 14px;
+}
+  
